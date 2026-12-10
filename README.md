@@ -8,6 +8,11 @@ This is a monorepo (`batac-dms`) built as a modular monolith — see [Architectu
 
 ---
 
+> **Attribution.** This platform began as OJT (on-the-job training) work for the Sangguniang
+> Panlungsod of Batac City. My team built the initial system; a later team continued it. The
+> repository therefore contains work beyond my own contribution — read it as a team project,
+> and treat the commit history as the record of who wrote what.
+
 ## Status
 
 This is Phase 1 of a multi-phase rollout. All backend modules targeted for Phase 1 (Infrastructure, Audit, IAM, Organization, Documents, Tracking, Workflow) are implemented, including the workflow engine's Vitest test suite. The frontend has its core flows built — secretary dashboard, assigned-steps queue, complaints intake, document requests, role assignment, committee management — with several admin and dashboard views (Mayor dashboard, `/sysadmin`, `/organization`, `/order-of-business`, `/sessions`) still outstanding.
